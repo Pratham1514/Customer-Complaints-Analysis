@@ -1,0 +1,11 @@
+{
+  "name": "CX Indigo Operations",
+  "dataColors": ["#6366F1", "#14B8A6", "#8B5CF6", "#F59E0B", "#FB7185", "#38BDF8"],
+  "background": "#080B14",
+  "foreground": "#F1F5F9",
+  "tableAccent": "#6366F1",
+  "visualStyles": {
+    "*": { "*": { "background": [{ "color": { "solid": { "color": "#101626" } }, "transparency": 0 }], "border": [{ "show": true, "color": { "solid": { "color": "#1E2942" } }, "radius": 10 }] } },
+    "page": { "*": { "background": [{ "color": { "solid": { "color": "#080B14" } }, "transparency": 0 }] } }
+  }
+}

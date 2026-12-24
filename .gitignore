@@ -1,0 +1,15 @@
+node_modules/
+web-dashboard/node_modules/
+web-dashboard/dist/
+dist/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+.env
+.env.*
